@@ -10067,6 +10067,36 @@
           "measured_at_h": 31.4
         }
       }
+    },
+    {
+      "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+      "symbol": "STEADY",
+      "at": 1795949563.5045774,
+      "at_human": "2026-11-29 10:52",
+      "alerted": false,
+      "composite": 49.1,
+      "safety": 68.0,
+      "social": 5,
+      "price0": 0.0002624,
+      "liq0": 72184.12,
+      "mcap0": 261547,
+      "age_h0": 34.800972831556535,
+      "marks": {}
+    },
+    {
+      "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+      "symbol": "CEO",
+      "at": 1795949589.9507983,
+      "at_human": "2026-11-29 10:53",
+      "alerted": false,
+      "composite": 56.4,
+      "safety": 74.5,
+      "social": 14,
+      "price0": 0.0004669,
+      "liq0": 117079.5,
+      "mcap0": 466922,
+      "age_h0": 15.351374636976454,
+      "marks": {}
     }
   ]
 }
