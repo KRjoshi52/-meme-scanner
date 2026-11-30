@@ -10093,6 +10093,11 @@
           "liq": 111227.37,
           "pct": 127.2,
           "measured_at_h": 8.2
+        },
+        "24h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
         }
       }
     },
@@ -10121,6 +10126,11 @@
           "liq": 131314.61,
           "pct": 20.2,
           "measured_at_h": 8.2
+        },
+        "24h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
         }
       }
     },
@@ -10149,6 +10159,13 @@
           "liq": 83801.59,
           "pct": -24.9,
           "measured_at_h": 6.3
+        },
+        "24h": {
+          "at": "2026-11-30 23:36",
+          "price": 0.0006852,
+          "liq": 88337.91,
+          "pct": -19.7,
+          "measured_at_h": 28.5
         }
       }
     }
