@@ -10168,6 +10168,21 @@
           "measured_at_h": 28.5
         }
       }
+    },
+    {
+      "mint": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+      "symbol": "GROKTIMUS",
+      "at": 1796127435.647371,
+      "at_human": "2026-12-01 12:17",
+      "alerted": false,
+      "composite": 49.5,
+      "safety": 64.7,
+      "social": 14,
+      "price0": 0.0008428,
+      "liq0": 71886.75,
+      "mcap0": 842675,
+      "age_h0": 37.91906809102376,
+      "marks": {}
     }
   ]
 }
