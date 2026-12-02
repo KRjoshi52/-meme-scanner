@@ -10182,6 +10182,32 @@
       "liq0": 71886.75,
       "mcap0": 842675,
       "age_h0": 37.91906809102376,
+      "marks": {
+        "1h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        },
+        "6h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        }
+      }
+    },
+    {
+      "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+      "symbol": "Jellykit",
+      "at": 1796209670.557105,
+      "at_human": "2026-12-02 11:07",
+      "alerted": false,
+      "composite": 55.9,
+      "safety": 66.1,
+      "social": 32,
+      "price0": 0.0007647,
+      "liq0": 67749.32,
+      "mcap0": 736126,
+      "age_h0": 1.6279320050726998,
       "marks": {}
     }
   ]
