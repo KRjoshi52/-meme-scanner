@@ -10192,6 +10192,11 @@
           "missed": true,
           "pct": null,
           "note": "not measured within the window"
+        },
+        "24h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
         }
       }
     },
@@ -10208,7 +10213,25 @@
       "liq0": 67749.32,
       "mcap0": 736126,
       "age_h0": 1.6279320050726998,
-      "marks": {}
+      "marks": {
+        "1h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        },
+        "6h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        },
+        "24h": {
+          "at": "2026-12-03 13:30",
+          "price": 0.0001559,
+          "liq": 33710.66,
+          "pct": -79.6,
+          "measured_at_h": 26.4
+        }
+      }
     }
   ]
 }
