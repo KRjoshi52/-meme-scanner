@@ -10232,6 +10232,21 @@
           "measured_at_h": 26.4
         }
       }
+    },
+    {
+      "mint": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump",
+      "symbol": "Seg",
+      "at": 1796404650.999848,
+      "at_human": "2026-12-04 17:17",
+      "alerted": false,
+      "composite": 50.7,
+      "safety": 72.4,
+      "social": 0,
+      "price0": 0.0002251,
+      "liq0": 31764.68,
+      "mcap0": 225051,
+      "age_h0": 2.7511104079861113,
+      "marks": {}
     }
   ]
 }
