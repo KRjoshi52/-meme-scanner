@@ -10309,6 +10309,34 @@
       "liq0": 29612.72,
       "mcap0": 134413,
       "age_h0": 0.6063783347574869,
+      "marks": {
+        "1h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        },
+        "6h": {
+          "at": "2026-12-06 21:19",
+          "price": 0.0004149,
+          "liq": 57346.54,
+          "pct": 201.7,
+          "measured_at_h": 8.3
+        }
+      }
+    },
+    {
+      "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+      "symbol": "NYSE",
+      "at": 1796591923.8137681,
+      "at_human": "2026-12-06 21:18",
+      "alerted": false,
+      "composite": 45.7,
+      "safety": 65.3,
+      "social": 0,
+      "price0": 0.000104,
+      "liq0": 21222.21,
+      "mcap0": 104097,
+      "age_h0": 4.120225352444119,
       "marks": {}
     }
   ]
