@@ -10267,6 +10267,21 @@
           "measured_at_h": 29.7
         }
       }
+    },
+    {
+      "mint": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
+      "symbol": "QI",
+      "at": 1796529085.7462234,
+      "at_human": "2026-12-06 03:51",
+      "alerted": false,
+      "composite": 49.0,
+      "safety": 69.2,
+      "social": 2,
+      "price0": 0.00177,
+      "liq0": 92680.65,
+      "mcap0": 1769885,
+      "age_h0": 49.2968734370931,
+      "marks": {}
     }
   ]
 }
