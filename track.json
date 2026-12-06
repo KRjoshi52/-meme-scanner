@@ -10281,6 +10281,34 @@
       "liq0": 92680.65,
       "mcap0": 1769885,
       "age_h0": 49.2968734370931,
+      "marks": {
+        "1h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        },
+        "6h": {
+          "at": "2026-12-06 13:03",
+          "price": 0.002047,
+          "liq": 102193.7,
+          "pct": 15.6,
+          "measured_at_h": 9.2
+        }
+      }
+    },
+    {
+      "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+      "symbol": "Blip",
+      "at": 1796562185.9637167,
+      "at_human": "2026-12-06 13:03",
+      "alerted": false,
+      "composite": 47.8,
+      "safety": 62.3,
+      "social": 14,
+      "price0": 0.0001375,
+      "liq0": 29612.72,
+      "mcap0": 134413,
+      "age_h0": 0.6063783347574869,
       "marks": {}
     }
   ]
