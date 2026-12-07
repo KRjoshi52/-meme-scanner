@@ -10293,6 +10293,13 @@
           "liq": 102193.7,
           "pct": 15.6,
           "measured_at_h": 9.2
+        },
+        "24h": {
+          "at": "2026-12-07 12:55",
+          "price": 8.6e-05,
+          "liq": 20309.22,
+          "pct": -95.1,
+          "measured_at_h": 33.1
         }
       }
     },
@@ -10339,6 +10346,11 @@
       "age_h0": 4.120225352444119,
       "marks": {
         "1h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        },
+        "6h": {
           "missed": true,
           "pct": null,
           "note": "not measured within the window"
