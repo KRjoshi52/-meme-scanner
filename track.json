@@ -10368,6 +10368,21 @@
           "measured_at_h": 29.6
         }
       }
+    },
+    {
+      "mint": "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump",
+      "symbol": "BITCAT",
+      "at": 1796777026.0060127,
+      "at_human": "2026-12-09 00:43",
+      "alerted": false,
+      "composite": 49.7,
+      "safety": 70.2,
+      "social": 2,
+      "price0": 0.0002675,
+      "liq0": 34264.46,
+      "mcap0": 267554,
+      "age_h0": 2.2044451965332033,
+      "marks": {}
     }
   ]
 }
