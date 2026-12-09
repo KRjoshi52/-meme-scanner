@@ -10382,6 +10382,34 @@
       "liq0": 34264.46,
       "mcap0": 267554,
       "age_h0": 2.2044451965332033,
+      "marks": {
+        "1h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        },
+        "6h": {
+          "at": "2026-12-09 12:03",
+          "price": 0.0002717,
+          "liq": 36147.95,
+          "pct": 1.6,
+          "measured_at_h": 11.3
+        }
+      }
+    },
+    {
+      "mint": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
+      "symbol": "LILBOO",
+      "at": 1796817769.781892,
+      "at_human": "2026-12-09 12:02",
+      "alerted": false,
+      "composite": 59.2,
+      "safety": 61.0,
+      "social": 55,
+      "price0": 0.0003142,
+      "liq0": 37185.91,
+      "mcap0": 314128,
+      "age_h0": 23.310494504462348,
       "marks": {}
     }
   ]
