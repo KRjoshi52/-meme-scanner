@@ -10394,6 +10394,13 @@
           "liq": 36147.95,
           "pct": 1.6,
           "measured_at_h": 11.3
+        },
+        "24h": {
+          "at": "2026-12-10 03:08",
+          "price": 2.078e-06,
+          "liq": 2252.92,
+          "pct": -99.2,
+          "measured_at_h": 26.4
         }
       }
     },
@@ -10410,7 +10417,18 @@
       "liq0": 37185.91,
       "mcap0": 314128,
       "age_h0": 23.310494504462348,
-      "marks": {}
+      "marks": {
+        "1h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        },
+        "6h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        }
+      }
     }
   ]
 }
