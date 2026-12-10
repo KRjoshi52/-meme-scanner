@@ -10427,6 +10427,13 @@
           "missed": true,
           "pct": null,
           "note": "not measured within the window"
+        },
+        "24h": {
+          "at": "2026-12-10 18:20",
+          "price": 0.0006338,
+          "liq": 53067.76,
+          "pct": 101.7,
+          "measured_at_h": 30.3
         }
       }
     }
