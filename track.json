@@ -10436,6 +10436,21 @@
           "measured_at_h": 30.3
         }
       }
+    },
+    {
+      "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
+      "symbol": "Vibed",
+      "at": 1797321600.4331946,
+      "at_human": "2026-12-15 08:00",
+      "alerted": false,
+      "composite": 51.2,
+      "safety": 65.5,
+      "social": 18,
+      "price0": 0.0002907,
+      "liq0": 47695.84,
+      "mcap0": 290077,
+      "age_h0": 41.088175126071505,
+      "marks": {}
     }
   ]
 }
