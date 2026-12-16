@@ -10483,6 +10483,34 @@
       "liq0": 20560.31,
       "mcap0": 60774,
       "age_h0": 56.00566646959093,
+      "marks": {
+        "1h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        },
+        "6h": {
+          "at": "2026-12-16 22:33",
+          "price": 6.171e-05,
+          "liq": 20956.48,
+          "pct": 1.4,
+          "measured_at_h": 7.6
+        }
+      }
+    },
+    {
+      "mint": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+      "symbol": "BrokAgenC",
+      "at": 1797460346.3610594,
+      "at_human": "2026-12-16 22:32",
+      "alerted": false,
+      "composite": 48.0,
+      "safety": 67.7,
+      "social": 2,
+      "price0": 0.0001342,
+      "liq0": 22597.31,
+      "mcap0": 134223,
+      "age_h0": 1.0664884611002605,
       "marks": {}
     }
   ]
