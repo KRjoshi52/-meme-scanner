@@ -10460,8 +10460,30 @@
           "missed": true,
           "pct": null,
           "note": "not measured within the window"
+        },
+        "24h": {
+          "at": "2026-12-16 14:55",
+          "price": 1.921e-05,
+          "liq": 11029.89,
+          "pct": -93.4,
+          "measured_at_h": 30.9
         }
       }
+    },
+    {
+      "mint": "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump",
+      "symbol": "RUNE",
+      "at": 1797432945.402087,
+      "at_human": "2026-12-16 14:55",
+      "alerted": false,
+      "composite": 48.0,
+      "safety": 60.5,
+      "social": 19,
+      "price0": 6.086e-05,
+      "liq0": 20560.31,
+      "mcap0": 60774,
+      "age_h0": 56.00566646959093,
+      "marks": {}
     }
   ]
 }
