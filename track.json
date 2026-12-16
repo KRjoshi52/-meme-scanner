@@ -10450,7 +10450,18 @@
       "liq0": 47695.84,
       "mcap0": 290077,
       "age_h0": 41.088175126071505,
-      "marks": {}
+      "marks": {
+        "1h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        },
+        "6h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        }
+      }
     }
   ]
 }
