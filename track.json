@@ -10546,6 +10546,27 @@
       "liq0": 390380.5,
       "mcap0": 37573519,
       "age_h0": 54.93750150695801,
+      "marks": {
+        "1h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        }
+      }
+    },
+    {
+      "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+      "symbol": "NOAH",
+      "at": 1797539428.2155106,
+      "at_human": "2026-12-17 20:30",
+      "alerted": true,
+      "composite": 86.9,
+      "safety": 82.6,
+      "social": 97,
+      "price0": 0.002356,
+      "liq0": 156490.18,
+      "mcap0": 2356341,
+      "age_h0": 25.80802032124837,
       "marks": {}
     }
   ]
