@@ -10495,6 +10495,13 @@
           "liq": 20956.48,
           "pct": 1.4,
           "measured_at_h": 7.6
+        },
+        "24h": {
+          "at": "2026-12-17 16:00",
+          "price": 4.1e-05,
+          "liq": 17033.63,
+          "pct": -32.6,
+          "measured_at_h": 25.1
         }
       }
     },
@@ -10525,6 +10532,21 @@
           "measured_at_h": 10.9
         }
       }
+    },
+    {
+      "mint": "nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump",
+      "symbol": "MCU",
+      "at": 1797523243.0077245,
+      "at_human": "2026-12-17 16:00",
+      "alerted": false,
+      "composite": 58.0,
+      "safety": 82.8,
+      "social": 0,
+      "price0": 0.03757,
+      "liq0": 390380.5,
+      "mcap0": 37573519,
+      "age_h0": 54.93750150695801,
+      "marks": {}
     }
   ]
 }
