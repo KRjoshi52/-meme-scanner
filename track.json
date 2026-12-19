@@ -10611,6 +10611,21 @@
           "measured_at_h": 24.4
         }
       }
+    },
+    {
+      "mint": "6AybprY6rWvPh6RLazzH6zmsmmziYYgL6zvYG5vmpump",
+      "symbol": "WAGMI",
+      "at": 1797719675.089533,
+      "at_human": "2026-12-19 22:34",
+      "alerted": false,
+      "composite": 56.6,
+      "safety": 74.4,
+      "social": 15,
+      "price0": 0.0001948,
+      "liq0": 28405.26,
+      "mcap0": 194854,
+      "age_h0": 0.6608575712076823,
+      "marks": {}
     }
   ]
 }
