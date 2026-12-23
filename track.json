@@ -10648,6 +10648,21 @@
           "measured_at_h": 26.1
         }
       }
+    },
+    {
+      "mint": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump",
+      "symbol": "BTCC",
+      "at": 1798020689.4852178,
+      "at_human": "2026-12-23 10:11",
+      "alerted": false,
+      "composite": 51.5,
+      "safety": 72.7,
+      "social": 2,
+      "price0": 0.0002474,
+      "liq0": 32238.79,
+      "mcap0": 247418,
+      "age_h0": 6.635967288614909,
+      "marks": {}
     }
   ]
 }
