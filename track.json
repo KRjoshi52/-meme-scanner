@@ -10674,8 +10674,30 @@
           "liq": 1354.73,
           "pct": -99.5,
           "measured_at_h": 7.2
+        },
+        "24h": {
+          "at": "2026-12-24 16:48",
+          "price": 1.276e-06,
+          "liq": 1379.47,
+          "pct": -99.5,
+          "measured_at_h": 30.6
         }
       }
+    },
+    {
+      "mint": "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump",
+      "symbol": "XMASMOON",
+      "at": 1798130795.9418204,
+      "at_human": "2026-12-24 16:46",
+      "alerted": false,
+      "composite": 51.7,
+      "safety": 73.0,
+      "social": 2,
+      "price0": 0.0001095,
+      "liq0": 21395.35,
+      "mcap0": 109477,
+      "age_h0": 0.7033165199788411,
+      "marks": {}
     }
   ]
 }
