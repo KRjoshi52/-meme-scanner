@@ -10702,8 +10702,30 @@
           "missed": true,
           "pct": null,
           "note": "not measured within the window"
+        },
+        "6h": {
+          "at": "2026-12-25 02:17",
+          "price": 1.192e-06,
+          "liq": 1263.92,
+          "pct": -98.9,
+          "measured_at_h": 9.5
         }
       }
+    },
+    {
+      "mint": "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump",
+      "symbol": "COOLMOON",
+      "at": 1798164988.3212306,
+      "at_human": "2026-12-25 02:16",
+      "alerted": false,
+      "composite": 51.2,
+      "safety": 73.2,
+      "social": 0,
+      "price0": 0.0002221,
+      "liq0": 31263.24,
+      "mcap0": 222030,
+      "age_h0": 0.5095330667453342,
+      "marks": {}
     }
   ]
 }
