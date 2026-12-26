@@ -10753,6 +10753,21 @@
           "measured_at_h": 30.4
         }
       }
+    },
+    {
+      "mint": "BgHCnHmCWa9hsC9s9LaBuVCoLv36wNp2FRp57V3vpump",
+      "symbol": "ZAPP",
+      "at": 1798326190.5063777,
+      "at_human": "2026-12-26 23:03",
+      "alerted": false,
+      "composite": 48.0,
+      "safety": 68.6,
+      "social": 0,
+      "price0": 0.0002212,
+      "liq0": 30660.44,
+      "mcap0": 221284,
+      "age_h0": 1.8104174721272785,
+      "marks": {}
     }
   ]
 }
