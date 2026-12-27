@@ -10767,7 +10767,13 @@
       "liq0": 30660.44,
       "mcap0": 221284,
       "age_h0": 1.8104174721272785,
-      "marks": {}
+      "marks": {
+        "1h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        }
+      }
     }
   ]
 }
