@@ -10802,7 +10802,20 @@
       "liq0": 25892.16,
       "mcap0": 108062,
       "age_h0": 31.25018570488824,
-      "marks": {}
+      "marks": {
+        "1h": {
+          "missed": true,
+          "pct": null,
+          "note": "not measured within the window"
+        },
+        "6h": {
+          "at": "2026-12-30 18:41",
+          "price": 6.68e-05,
+          "liq": 19453.2,
+          "pct": -41.2,
+          "measured_at_h": 7.4
+        }
+      }
     }
   ]
 }
