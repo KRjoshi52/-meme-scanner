@@ -10788,6 +10788,21 @@
           "measured_at_h": 26.1
         }
       }
+    },
+    {
+      "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
+      "symbol": "FIDEL",
+      "at": 1798629507.6714516,
+      "at_human": "2026-12-30 11:18",
+      "alerted": false,
+      "composite": 59.9,
+      "safety": 61.2,
+      "social": 57,
+      "price0": 0.0001136,
+      "liq0": 25892.16,
+      "mcap0": 108062,
+      "age_h0": 31.25018570488824,
+      "marks": {}
     }
   ]
 }
